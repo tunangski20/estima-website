@@ -515,7 +515,8 @@ button{
 
 .ad-header::before,
 .event-header::before,
-.branded-header::before{
+.branded-header::before,
+.para-sa-bayan-header::before{
     content: '';
     position: absolute;
     top: 0;
@@ -527,7 +528,8 @@ button{
 
 .ad-header::after,
 .event-header::after,
-.branded-header::after{
+.branded-header::after,
+.para-sa-bayan-header::after{
     content: '';
     position: absolute;
     width: 100%;
@@ -629,6 +631,7 @@ button{
 
 .political-holder{
     max-width: 1200px;
+    width: 100%;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -935,5 +938,14 @@ button{
     }
 }
 
+
+.para-sa-bayan-header{
+    position: relative;
+    background: url('../img/para-sa-bayan/flag.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    z-index: 1;
+}
 
 
